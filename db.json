@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "nombre": "Bray",
+      "email": "bray@gmail.com",
+      "password": "1234",
+      "rol": "admin"
+    },
+    {
+      "id": "2",
+      "nombre": "Brayder",
+      "email": "b@gmail.com",
+      "password": "1234",
+      "rol": "user"
+    },
+    {
+      "id": "3",
+      "nombre": "Mango",
+      "email": "mango@gmail.com",
+      "password": "1234",
+      "rol": "user"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "userId": "2",
+      "userEmail": "b@gmail.com",
+      "items": [
+        {
+          "title": "Clasic Beef Buguer",
+          "price": 8.99,
+          "image": "img/burguer1.png",
+          "quantity": 5
+        },
+        {
+          "title": "Golden Fries",
+          "price": 3.99,
+          "image": "img/papitas.png",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": "bd41",
+      "userId": "3",
+      "userEmail": "mango@gmail.com",
+      "items": [
+        {
+          "title": "Golden Fries",
+          "price": 3.99,
+          "image": "http://127.0.0.1:5500/img/papitas.png",
+          "quantity": 1
+        },
+        {
+          "title": "Donut Box",
+          "price": 6,
+          "image": "http://127.0.0.1:5500/img/donas.png",
+          "quantity": 1
+        },
+        {
+          "title": "Cola zero",
+          "price": 2.5,
+          "image": "http://127.0.0.1:5500/img/malteada.png",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "64f8",
+      "userId": "3",
+      "userEmail": "mango@gmail.com",
+      "items": [
+        {
+          "title": "Golden Fries",
+          "price": 3.99,
+          "image": "http://127.0.0.1:5500/img/papitas.png",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}
